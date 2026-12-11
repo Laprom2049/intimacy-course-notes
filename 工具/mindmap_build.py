@@ -128,8 +128,6 @@ def main():
         lines.append(f"        {label}")
         for title, main_, modules in group:
             lines.append(f"            {clean(title, 24)}")
-            if main_:
-                lines.append(f"                {clean(main_, 24)}")
     lines += ["```", "", "## 课程表", "", "| # | 课程 | 主旨 | 导图 |", "|---|---|---|---|"]
     for i, (title, main_, modules) in enumerate(docs, 1):
         lines.append(f"| {i} | {title} | {main_} | [{title}.md]({title}.md) |")
